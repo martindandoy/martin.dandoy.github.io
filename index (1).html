@@ -222,7 +222,7 @@ section::before{-webkit-mask-image:var(--t1),linear-gradient(180deg,transparent,
 .ridge.up{margin-top:90px;margin-bottom:-1px}.ridge.up+.dark,.ridge.up+.contact{margin-top:0}
 .ridge.down{transform:scaleY(-1);margin-top:-1px}
 .ridge.foot{position:absolute;left:0;right:0;bottom:-1px;z-index:2}
-.hero .hin{padding-bottom:clamp(90px,12vh,130px)}
+.hero .hin{padding-top:84px;padding-bottom:clamp(90px,12vh,130px)}
 .hero h1{font-size:clamp(62px,12vw,156px);letter-spacing:-.035em;line-height:.9;text-shadow:0 10px 40px rgba(0,0,0,.35)}
 .strip{position:relative}
 .cvs{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
@@ -309,7 +309,7 @@ th,td{text-align:right;padding:12px 8px;border-bottom:1px solid var(--line)}th:f
     <p class="sub rv">Élève-ingénieur en mécanique à l'UTC, parcours Conception Mécanique Intégrée.</p>
     <p class="txt rv">Passionné de montagne, je souhaite y travailler et mettre mon métier d'ingénieur au service de la montagne et de ses activités.</p>
     <div class="cta rv"><a class="btn" href="#projets">Voir les projets</a><a class="btn o" href="#terrain">Terrain et montagne</a></div>
-    <div class="cvs rv"><a href="docs/CV_Martin_Dandoy_Sport_Outdoor.pdf" download><b>CV équipement outdoor</b><small>PDF</small></a><a href="docs/CV_Martin_Dandoy_Milieux_Montagnards.pdf" download><b>CV milieux naturels de montagne</b><small>PDF</small></a></div>
+    <div class="cvs rv"><p style="flex-basis:100%;margin:0;font-size:14px;opacity:.85">Mon CV existe en deux versions, selon le domaine du poste :</p><a href="docs/CV_Martin_Dandoy_Sport_Outdoor.pdf" download><b>CV conception · sport et montagne</b><small>PDF</small></a><a href="docs/CV_Martin_Dandoy_Milieux_Montagnards.pdf" download><b>CV mesure · montagne et environnement</b><small>PDF</small></a></div>
   </div></div>
   <div class="topo0"></div>
   <div class="scroll">Défiler</div>
@@ -364,7 +364,7 @@ th,td{text-align:right;padding:12px 8px;border-bottom:1px solid var(--line)}th:f
   <p class="lead0 rv">Transformer des traces GPX d'itinéraires de montagne en indicateurs lisibles : distance, dénivelé, altitudes et pentes traversées, avec une carte interactive à explorer.</p>
   <div class="stats rv"><div><b>757 km</b>cinq itinéraires</div><div><b>42 150 m</b>dénivelé positif</div><div><b>3 139 m</b>point culminant</div><div><b>54</b>points hauts franchis</div></div>
   <div class="mapbox rv"><button type="button" id="mapbtn"><span>Explorer la carte interactive ici</span></button></div>
-  <div class="dls rv"><a class="dl go" href="itinerances/">Ouvrir la carte et l'analyse</a><a class="dl go" href="https://github.com/martindandoy/martin.dandoy.github.io/tree/main/itinerances" target="_blank" rel="noopener">Code et README</a></div>
+  <div class="dls rv"><a class="dl go" href="https://martindandoy.github.io/gpx-trail-analyzer/" target="_blank" rel="noopener">Ouvrir la carte et l'analyse</a><a class="dl go" href="https://github.com/martindandoy/gpx-trail-analyzer" target="_blank" rel="noopener">Code et README</a></div>
   <div class="cg">
     <div class="rv"><h4>Ce que j'ai fait</h4><ul>
       <li>J'ai écrit un script Python qui lit les traces GPX de cinq itinéraires que j'ai parcourus (Tour des Écrins, GR5 Nord et Sud, Tour du Mont Thabor, Chartreuse), soit 757 km au total.</li>
@@ -589,7 +589,7 @@ $("#hs").innerHTML=["terrain-1","terrain-2","terrain-7","terrain-3","terrain-4",
 $("#dl-ces").innerHTML=`<a class="dl" href="docs/Dossier_de_cesure.pdf" download data-file="docs/Dossier_de_cesure.pdf">Dossier de césure (PDF)</a>`;
 $("#dl-fds").innerHTML=`<a class="dl" href="docs/Fete-de-la-science_compte-rendu.pdf" download data-file="docs/Fete-de-la-science_compte-rendu.pdf">Rapport d'activité Z-Métrix (PDF)</a>`;
 $("#dl-c3d").innerHTML=`<a class="dl" href="docs/Certificat_C3D-Pre.pdf" download data-file="docs/Certificat_C3D-Pre.pdf">Certificat (PDF)</a>`;
-(()=>{const L=[];if(CONTACT.email)L.push(`<a href="mailto:${CONTACT.email}">${CONTACT.email}</a>`);if(CONTACT.linkedin)L.push(`<a href="${CONTACT.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`);if(CONTACT.polarsteps)L.push(`<a href="${CONTACT.polarsteps}" target="_blank" rel="noopener">Carnets d'itinérance</a>`);L.push(`<a href="docs/CV_Martin_Dandoy_Sport_Outdoor.pdf" download>CV équipement outdoor</a>`,`<a href="docs/CV_Martin_Dandoy_Milieux_Montagnards.pdf" download>CV milieux naturels de montagne</a>`);$("#clinks").innerHTML=L.join("")})();
+(()=>{const L=[];if(CONTACT.email)L.push(`<a href="mailto:${CONTACT.email}">${CONTACT.email}</a>`);if(CONTACT.linkedin)L.push(`<a href="${CONTACT.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`);if(CONTACT.polarsteps)L.push(`<a href="${CONTACT.polarsteps}" target="_blank" rel="noopener">Carnets d'itinérance</a>`);L.push(`<a href="docs/CV_Martin_Dandoy_Sport_Outdoor.pdf" download>CV conception · sport et montagne</a>`,`<a href="docs/CV_Martin_Dandoy_Milieux_Montagnards.pdf" download>CV mesure · montagne et environnement</a>`);$("#clinks").innerHTML=L.join("")})();
 
 /* fichiers absents : on masque boutons et vidéos (sur serveur web uniquement) */
 if(location.protocol.startsWith("http")){
@@ -642,7 +642,7 @@ document.querySelectorAll(".proj").forEach(a=>{
  b.onclick=()=>{const o=f.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=o?"Voir moins":t};
 });
 /* carte interactive chargée au clic */
-document.getElementById("mapbtn").onclick=e=>{const f=document.createElement("iframe");f.src="itinerances/index.html#carte";f.title="Carte interactive des itinéraires";e.currentTarget.replaceWith(f)};
+document.getElementById("mapbtn").onclick=e=>{const f=document.createElement("iframe");f.src="https://martindandoy.github.io/gpx-trail-analyzer/#carte";f.title="Carte interactive des itinéraires";e.currentTarget.replaceWith(f)};
 /* menu mobile */
 const mn=document.querySelector(".menu"),nv=document.getElementById("nav");
 mn.onclick=()=>mn.setAttribute("aria-expanded",nv.classList.toggle("open"));
