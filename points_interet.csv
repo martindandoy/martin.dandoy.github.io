@@ -1,0 +1,96 @@
+﻿itineraire,nom,type,lat,lon,alt,km
+Tour des Écrins,Refuge des Mouterres,"Refuge, hébergement",45.05612,6.21165,2241,16.8
+Tour des Écrins,Lac Noir,Lac,45.04973,6.22761,2433,20.2
+Tour des Écrins,Lac Lérié,Lac,45.04841,6.23389,2375,21.1
+Tour des Écrins,Lac du Pontet,Lac,45.05182,6.35172,1978,36.4
+Tour des Écrins,Lac de l'Étoile,Lac,44.98262,6.39919,2240,47.3
+Tour des Écrins,Lac du Glacier d'Arsine,Lac,44.97225,6.41441,2451,49.4
+Tour des Écrins,Lac de la Douche,Lac,44.97696,6.44675,1923,54.1
+Tour des Écrins,Panorama de la Vallée du Fournel,Point de vue,44.79989,6.5159,1718,88.8
+Tour des Écrins,Pas de la Cavale,"Col, sommet",44.76862,6.35401,2700,106.5
+Tour des Écrins,Refuge de la Chaumette,"Refuge, hébergement",44.76497,6.32488,1793,112.0
+Tour des Écrins,Le col de Vallonpierre,"Col, sommet",44.78873,6.2816,2566,121.0
+Tour des Écrins,Vue sur le Sirac,Point de vue,44.82124,6.29506,1598,127.6
+Tour des Écrins,Refuge du Clot Xavier-Blanc,"Refuge, hébergement",44.82918,6.27534,1401,130.2
+Tour des Écrins,Refuge des Souffles,"Refuge, hébergement",44.84477,6.14657,1945,147.1
+Tour des Écrins,Col de la Vaurze,"Col, sommet",44.84687,6.11397,2460,153.1
+Tour des Écrins,Le Désert en Valjouffrey,"Village, patrimoine",44.86873,6.09046,1263,158.4
+Tour des Écrins,Col de Côte-Belle,"Col, sommet",44.89245,6.07922,2272,163.8
+Tour des Écrins,Valsenestre Bivouac,"Eau, camping",44.90735,6.06111,1348,169.3
+Tour des Écrins,Valsenestre and Valjouffrey,"Village, patrimoine",44.90923,6.05401,1297,170.0
+Tour des Écrins,Col de la Muzelle,"Col, sommet",44.93306,6.0882,2574,176.6
+Tour des Écrins,Lac de la Muzelle,Lac,44.95069,6.0949,2102,179.1
+Tour des Écrins,Refuge de la Muzelle,"Refuge, hébergement",44.95295,6.09724,2117,179.4
+GR5 Nord,Lac Vert,Lac,45.95026,6.7535,1274,1.4
+GR5 Nord,Lac de Pormenaz,Lac,45.96223,6.79203,1950,6.2
+GR5 Nord,Camping gratuit,"Eau, camping",45.75882,6.7098,1698,50.7
+GR5 Nord,Table d'orientation au Col du Bonhomme,"Col, sommet",45.73505,6.70721,2318,54.6
+GR5 Nord,Refuge du Col de la Croix du Bonhomme,"Refuge, hébergement",45.72216,6.71759,2437,56.6
+GR5 Nord,Col de la Sauce (2 307 m),"Col, sommet",45.71169,6.69438,2301,59.7
+GR5 Nord,Refuge du Plan de la Lai,"Refuge, hébergement",45.69323,6.66872,1817,63.3
+GR5 Nord,Cormet de Roselend,"Col, sommet",45.69131,6.69046,1965,65.3
+GR5 Nord,Lac de la Plagne,Lac,45.48612,6.84,2143,114.4
+GR5 Nord,Refuge Entre le Lac,Lac,45.48041,6.83884,2158,115.1
+GR5 Nord,Refuge de la Leisse,"Refuge, hébergement",45.3969,6.88235,2472,132.6
+GR5 Nord,Lac des Vaches,Lac,45.39869,6.77789,2324,144.8
+GR5 Nord,Lacs Sainte-Marguerite,Lac,45.12483,6.59489,2509,193.3
+GR5 Sud,Lac de Roue,Lac,44.76048,6.76631,1844,25.4
+GR5 Sud,Col Fromage,"Col, sommet",44.68966,6.80603,2281,40.1
+GR5 Sud,Village de Fouillouse,"Village, patrimoine",44.52599,6.80447,1898,71.4
+GR5 Sud,Larche,"Village, patrimoine",44.45096,6.84659,1679,84.4
+GR5 Sud,Lac du Lauzanier et chapelle Notre-Dame-des-Lumières,Lac,44.38004,6.87188,2282,94.4
+GR5 Sud,Lacs Morgon,Lac,44.33582,6.90793,2413,103.2
+GR5 Sud,Refuge du Lac de Vens,Lac,44.31679,6.94193,2351,111.0
+GR5 Sud,Roya,"Village, patrimoine",44.18929,6.9288,1504,136.2
+GR5 Sud,Refuge de Longon,"Refuge, hébergement",44.13921,7.04676,1893,155.4
+GR5 Sud,Saint-Dalmas,"Village, patrimoine",44.06652,7.20269,1285,179.1
+Tour du Mont Thabor,Lac Laramon,Lac,45.04781,6.55689,2358,10.2
+Tour du Mont Thabor,Lac du Serpent,Lac,45.05319,6.56203,2449,11.2
+Tour du Mont Thabor,Refuge du Ricou,"Refuge, hébergement",45.0463,6.54385,2112,14.0
+Tour du Mont Thabor,Lac de la Cula,Lac,45.06316,6.54854,2439,17.6
+Tour du Mont Thabor,le lac encadré par les montagnes,Lac,45.06488,6.54949,2443,18.0
+Tour du Mont Thabor,un avant-goût du paradis,Point de vue,45.08155,6.52153,2399,23.7
+Tour du Mont Thabor,Lac Rond,Lac,45.08493,6.52793,2441,25.2
+Tour du Mont Thabor,Refuge des Drayères,"Refuge, hébergement",45.0812,6.50807,2179,27.4
+Tour du Mont Thabor,Lac de la Clarée,Lac,45.08417,6.4884,2429,29.8
+Tour du Mont Thabor,Croix de rochille,"Col, sommet",45.08492,6.48588,2447,30.1
+Tour du Mont Thabor,Lac du Grand Ban,Lac,45.08634,6.47538,2463,31.0
+Tour du Mont Thabor,Col de la Plagnette,"Col, sommet",45.0884,6.4764,2501,31.4
+Tour du Mont Thabor,Sous la Borgette,Autre,45.10634,6.47889,2226,34.2
+Tour du Mont Thabor,Lac Vert,Lac,45.14199,6.49336,1985,41.4
+Tour du Mont Thabor,Table de pique-nique,"Eau, camping",45.16369,6.52058,2215,50.6
+Tour du Mont Thabor,Le long du ruisseau du Col des Marches,"Col, sommet",45.1629,6.52197,2237,50.8
+Tour du Mont Thabor,Col des Marches,"Col, sommet",45.1635,6.5403,2686,52.8
+Tour du Mont Thabor,Refuge des Marches,"Refuge, hébergement",45.15742,6.56542,2207,56.4
+Tour du Mont Thabor,Belle haute vallée,Point de vue,45.15362,6.56432,2243,56.9
+Tour du Mont Thabor,Lac des Bataillères,Lac,45.14218,6.56529,2419,58.8
+Tour du Mont Thabor,Vue sur le Lac des Bataillères,Lac,45.13782,6.57364,2594,59.8
+Tour du Mont Thabor,Col de Battalières,"Col, sommet",45.1309,6.5782,2749,60.8
+Tour du Mont Thabor,Petit Lac d'Alpage,Lac,45.12858,6.5813,2678,61.2
+Tour du Mont Thabor,Lacs Sainte-Marguerite,Lac,45.12483,6.59489,2515,62.6
+Tour du Mont Thabor,Lac Rond du Thabor,Lac,45.12359,6.5985,2503,62.9
+Tour du Mont Thabor,Refuge du Thabor,"Refuge, hébergement",45.12332,6.5998,2494,63.1
+Tour du Mont Thabor,Col de la Vallée Étroite,"Col, sommet",45.11982,6.60688,2433,64.0
+Tour du Mont Thabor,Mont Thabor,"Col, sommet",45.11412,6.56392,3139,70.4
+Tour du Mont Thabor,Chapelle Notre-Dame des Douleurs,"Village, patrimoine",45.11373,6.56591,3132,70.6
+Tour du Mont Thabor,Col des Méandes,"Col, sommet",45.10705,6.57824,2711,72.5
+Tour du Mont Thabor,Lac du Peyron,Lac,45.10858,6.59113,2437,66.5
+Tour du Mont Thabor,Petit lac,Lac,45.09328,6.60689,2121,77.4
+Tour du Mont Thabor,La Vallée Étroite,Autre,45.09174,6.60649,2092,77.6
+Chartreuse,Vue sur Grenoble depuis le Fort de la Bastille,Point de vue,45.1989,5.72449,453,3.2
+Chartreuse,Vue sur les montagnes de la Chartreuse,Point de vue,45.23734,5.74596,992,8.9
+Chartreuse,Fontaine publique,"Eau, camping",45.23393,5.75105,775,10.8
+Chartreuse,Relais Saint-Eynard,"Village, patrimoine",45.23487,5.76246,1227,14.2
+Chartreuse,Fort du Saint-Eynard,"Village, patrimoine",45.235,5.7641,1214,14.3
+Chartreuse,Magnificent view of the Grésivaudan,Point de vue,45.23589,5.76783,1209,14.6
+Chartreuse,Vue du massif de la Chartreuse sur la vallée,Point de vue,45.24044,5.77576,1226,15.5
+Chartreuse,Vue sur Le Sappey-en-Chartreuse,Point de vue,45.25264,5.7819,1117,17.6
+Chartreuse,Le Sappey-en-Chartreuse,"Village, patrimoine",45.2599,5.7775,1004,18.7
+Chartreuse,Habert de Chamechaude,"Village, patrimoine",45.27992,5.79244,1552,22.0
+Chartreuse,Émeindras du dessus,"Village, patrimoine",45.28146,5.80994,1426,24.0
+Chartreuse,Plateau Emeyndras,"Eau, camping",45.28464,5.81916,1401,25.1
+Chartreuse,Col du Coq,"Col, sommet",45.3026,5.83703,1424,28.6
+Chartreuse,Col des Ayes,"Col, sommet",45.3102,5.84227,1524,29.9
+Chartreuse,Saint-Pierre-de-Chartreuse,"Village, patrimoine",45.3418,5.81585,887,35.6
+Chartreuse,Col du Cucheron,"Col, sommet",45.3655,5.83415,1140,40.4
+Chartreuse,Chalet du cirque de Saint-Même,"Refuge, hébergement",45.3993,5.8914,863,52.8

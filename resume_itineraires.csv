@@ -1,0 +1,7 @@
+﻿itineraire,distance_km,denivele_positif_m,denivele_negatif_m,altitude_min_m,altitude_max_m,altitude_moyenne_m,pente_moyenne_en_montee_pct,points_hauts_franchis,km_effort,duree_marche_estimee_h,emprise_enveloppe_convexe_km2,sinuosite,poi,dplus_brut_m,dplus_lisse_sans_seuil_m,longueur_brute_km
+Tour des Écrins,186.3,10710,11420,939.0,2701,1793.0,16.9,11,293,84,910.0,3.73,22,10930.0,10850.0,186.3
+GR5 Nord,220.0,12040,10990,736.0,2753,1821.0,15.4,14,340,96,1558.0,1.91,13,12290.0,12210.0,220.0
+GR5 Sud,202.5,10650,11230,496.0,2662,1797.0,14.7,13,309,89,1316.0,1.79,10,10970.0,10870.0,202.5
+Tour du Mont Thabor,81.1,4580,4430,1604.0,3139,2263.0,15.3,8,127,36,142.0,3.79,33,4680.0,4650.0,81.1
+Chartreuse,67.5,4170,3350,215.0,1669,1089.0,16.5,8,109,31,101.0,1.93,17,4340.0,4280.0,67.5
+Total,757.4,42150,41420,,3139,,,54,1178,336,,,95,,,
